@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #eee;
+}
+
+#main-header {
+  background: #000;
+  padding: 30px;
+  text-align: center;
+  border-bottom: 5px solid #4a5d23;
+}
+
+#page-title {
+  color: #4a5d23;
+  letter-spacing: 5px;
+  font-size: 2rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dino-card {
+  background: #2d2d2d;
+  border: 1px solid #444;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.dino-card:hover {
+  transform: translateY(-5px);
+  border-color: #4a5d23;
+}
+
+.dino-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-title {
+  color: #4a5d23;
+  margin: 15px 0 10px;
+  font-size: 1.4rem;
+}
+
+.card-desc {
+  color: #bbb;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+#main-footer {
+  padding: 40px;
+  text-align: center;
+  background: #000;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  #page-title {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  #main-header {
+    padding: 20px;
+  }
+}
+@media (max-width: 375px) {
+  #page-title {
+    font-size: 1.4rem;
+  }
+
+  .dino-card {
+    padding: 10px;
+  }
+
+  .card-title {
+    font-size: 1.2rem;
+  }
+}
